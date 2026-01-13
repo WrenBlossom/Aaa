@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Sweet Birthday Popup",
+  "description": "Shows a cute pickup line in the corner on every new tab.",
+  "version": "2.0",
+  "permissions": ["storage"],
+  "content_scripts": [
+    {
+      "matches": ["https://*/*", "http://*/*"],
+      "js": ["lines.js", "content.js"],
+      "css": ["style.css"]
+    }
+  ]
+}
